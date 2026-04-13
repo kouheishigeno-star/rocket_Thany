@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" fill="none">
+  <!-- 流れるアクセントライン -->
+  <path
+    d="M 0 44 Q 60 20 120 38 T 240 28"
+    stroke="rgba(255,255,255,0.15)"
+    stroke-width="1"
+    fill="none"
+  />
+
+  <!-- T -->
+  <text x="0"   y="36" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="200" letter-spacing="2" fill="rgba(255,255,255,0.9)">T</text>
+  <!-- H -->
+  <text x="26"  y="36" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="200" letter-spacing="2" fill="rgba(255,255,255,0.9)">H</text>
+  <!-- A（アクセントカラー） -->
+  <text x="54"  y="36" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="200" letter-spacing="2" fill="#f97316">A</text>
+  <!-- N -->
+  <text x="80"  y="36" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="200" letter-spacing="2" fill="rgba(255,255,255,0.9)">N</text>
+  <!-- Y -->
+  <text x="108" y="36" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="200" letter-spacing="2" fill="rgba(255,255,255,0.9)">Y</text>
+
+  <!-- サブテキスト -->
+  <text x="2" y="50" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="8" font-weight="300" letter-spacing="6" fill="rgba(255,255,255,0.35)">ROCKET CLUB</text>
+</svg>
